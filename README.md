@@ -25,3 +25,13 @@ This repository contains my ICT lab assignments and practical work completed dur
 
 ## Purpose
 The purpose of this repository is to organize, manage, and present my ICT lab work using Git and GitHub.
+
+## Learning Outcomes
+
+Through these ICT lab activities, I learned:
+
+- Creating and formatting documents in Microsoft Word.
+- Working with spreadsheets in Microsoft Excel.
+- Creating programs using Snap! Programming.
+- Organizing files and folders.
+- Using Git and GitHub for version control.
