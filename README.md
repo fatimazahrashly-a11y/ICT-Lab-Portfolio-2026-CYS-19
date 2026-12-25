@@ -35,3 +35,9 @@ Through these ICT lab activities, I learned:
 - Creating programs using Snap! Programming.
 - Organizing files and folders.
 - Using Git and GitHub for version control.
+
+## Conclusion
+
+This repository represents my ICT lab work and my understanding of Git and GitHub.
+
+Through this assignment, I learned how to organize files, create repositories, track changes, make commits, clone repositories, and push changes to GitHub. 
